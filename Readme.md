@@ -1,5 +1,4 @@
-import pypandoc, os
-content = r'''# ClipForge AI — AI Video Clipping SaaS
+# ClipForge AI — AI Video Clipping SaaS
 
 > Turn long videos into short, ready-to-publish clips with AI.
 
